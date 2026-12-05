@@ -1,0 +1,13 @@
+hammadzamansial@fedora:~/Documents/new_one$ git push origin master
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (3/3), 333 bytes | 333.00 KiB/s, done.
+
+  dede
+* master
+muhammadzamansial@fedora:~/Documents/new_one$ git checkout dede
+Switched to branch 'dede'
+muhammadzamansial@fedora:~/Documents/new_one$ touch newen
+muhammadzamansial@fedora:~/Documents/new_one$ 
