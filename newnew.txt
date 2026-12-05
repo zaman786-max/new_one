@@ -1,0 +1,15 @@
+1. Git is a version control system.
+2. Linux is an open-source operating system.
+3. I am learning DevOps.
+4. GitHub stores code online.
+5. Git helps developers track changes.
+6. A repository contains project files.
+7. A branch is used for separate development.
+8. Commit saves a snapshot of changes.
+9. Push uploads code to GitHub.
+10. Pull downloads remote changes.
+11. Fork creates a copy of a repository.
+12. Clone copies a repository to your computer.
+13. Merge combines changes from branches.
+14. Pull Request asks to merge code.
+15. I am practicing Git commands.
