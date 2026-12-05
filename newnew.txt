@@ -13,3 +13,7 @@
 13. Merge combines changes from branches.
 14. Pull Request asks to merge code.
 15. I am practicing Git commands.
+zaman 
+git add .
+git commit -m "Added random lines"
+git push
